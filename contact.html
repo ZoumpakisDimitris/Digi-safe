@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Get in touch</title>
+	<meta name="description" content="Contact the DigiSafe team.">
+	<meta name="theme-color" content="#01495f">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;800&display=swap">
+	<link rel="stylesheet" href="angus.css">
+	<link rel="icon" type="image/png" sizes="32x32" href="favicon_io/DS-1.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+	<link rel="manifest" href="favicon_io/site.webmanifest">
+	<script src="script.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="page-header">
+	<nav class="navbar" aria-label="Main">
+		<ul>
+			<li><a href="index.html">Home</a></li>
+			<li><a href="about.html">About</a></li>
+			<li><a href="services.html">Services</a></li>
+			<li><a href="contact.html" aria-current="page">Contact us</a></li>
+		</ul>
+		<img class="logo" src="pics/ds-logo.jpg" alt="DigiSafe logo" width="50" height="50">
+	</nav>
+
+</header>
+
+<main id="main">
+<section>
+	<div class="cu">
+		<h1>Get in touch with us</h1>
+	</div>
+	<div class="form-container">
+		<form id="contact-form" action="#" novalidate>
+			<label for="fname">First name</label>
+			<input type="text" id="fname" name="firstname" placeholder="Your name.." autocomplete="given-name" required>
+
+			<label for="lname">Last name</label>
+			<input type="text" id="lname" name="lastname" placeholder="Your last name.." autocomplete="family-name" required>
+
+			<label for="eml">E-mail</label>
+			<input type="email" id="eml" name="email" placeholder="Your email" autocomplete="email" required>
+
+			<label for="country">Country</label>
+			<select id="country" name="country" autocomplete="country-name">
+				<option value="cyprus">Cyprus</option>
+				<option value="greece">Greece</option>
+				<option value="usa">USA</option>
+				<option value="canada">Canada</option>
+				<option value="other">Other</option>
+			</select>
+
+			<label for="subject">Message</label>
+			<textarea id="subject" name="subject" placeholder="Write something.." rows="8" required></textarea>
+
+			<input type="submit" value="Submit">
+			<p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+		</form>
+	</div>
+</section>
+</main>
+<footer>
+	<h3>&copy; <span id="year">2023</span> DigiSafe. All rights reserved.</h3>
+</footer>
+<button type="button" class="scroll-up" id="scroll-up" aria-label="Scroll to top">&uarr;</button>
+</body>
+</html>
