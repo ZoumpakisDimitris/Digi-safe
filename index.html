@@ -1,169 +1,167 @@
 <!DOCTYPE html>
 <html lang="en">
-<head> 
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>DigiSafe</title>
+	<meta name="description" content="DigiSafe is a cybersecurity awareness site for university students: passwords, phishing, safe links and tools.">
+	<meta name="theme-color" content="#01495f">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;800&display=swap">
 	<link rel="stylesheet" href="angus.css">
-	<script src="sky.js" defer></script>
-		<meta charset="UTF-8">
-			<style>		/* Applying custom font (taken from google fonts) */
-				@import url('https://fonts.googleapis.com/css2?family=Syne:wght@800&display=swap');
-			  	</style>
-			<title>DigiSafe</title>
-		<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 	<link rel="icon" type="image/png" sizes="32x32" href="favicon_io/DS-1.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+	<link rel="manifest" href="favicon_io/site.webmanifest">
+	<script src="script.js" defer></script>
 </head>
-	
-<body>	
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="land">
+	<nav class="navbar" aria-label="Main">
+		<ul>
+			<li><a href="index.html" aria-current="page">Home</a></li>
+			<li><a href="about.html">About</a></li>
+			<li><a href="services.html">Services</a></li>
+			<li><a href="contact.html">Contact us</a></li>
+		</ul>
+		<img class="logo" src="pics/ds-logo.jpg" alt="DigiSafe logo" width="50" height="50">
+	</nav>
 
-<!-- Scroll up button 
-	<script> const scrollUp = document.querySelector("#scroll-up");
-scrollUp.addEventListener("click", () => {
-  	window.scrollTo({
-    	top: 0,
-		left: 0,
-    	behavior: "smooth",
-  	});
-});
-	</script>
-	
-		<i class="scroll-up" id="scroll-up"> 
-			<img src="up-arrow.png"
-       	class="up-arrow" alt="up-arrow"/>
-</i>
-Scroll up button -->
-
-<!-- Light theme/Dark theme switch button 
-<div class="theme-switch">
-    <input type="checkbox" class="checkbox" id="checkbox" />
-    <label for="checkbox" class="label">
-       <ion-icon name="partly-sunny-outline" class="sun"></ion-icon>
-       <ion-icon name="moon-outline" class="moon"></ion-icon>
-       <div class="switcher"></div>
-    </label>
-</div> 
- Light theme/Dark theme switch button -->
-
-	<!-- Landing page -->
-<section div class="land"> 
-	<style> {tab-size: 16;} 
-		</style> 	
-	<!-- Navigation Bar -->
-	
-<div class="navbar">
-	<ul> <!-- Creating navigation bar & linking from external page -->	
-		<li><a href="index.html">Home</a> </li> 
-			<li><a href="about.html">About</a> </li> 
-				<li><a href="Services.html">Services</a> </li> 
-			<li><a href="Contact.html">Contact us</a> </li> 
-				<a href="#"> </a> <img src="pics\DS.jpg" alt="our cool logo"
-					height="50px" width="50px" style="vertical-align: top;margin: 0px 30px;margin-left: 1100px;"
-					> 
-			<!-- <input type="text" placeholder="Search.."> -->
-	</ul>	
-</div>
-
-		<a href="#" class="title"> 
-			<h1 class="title"> DigiSafe </h1> </a>
-				<h2 class="cc">Keep your information Personal</h3>
-			<h3 class="cc"> Stay safe and prepared against cybercrime and malicious actions </p>
-		<h2 class="cd">Your Information is Precious</h2>
-	<iframe src="https://www.youtube.com/watch?v=YuzE-NCP9YE&pp=ygUfY3liZXJzZWN1cml0eSB0aXBzIGZvciBzdHVkZW50cw%3D%3D" width="600" height="350" border="none" title="Cybersecurity advice">
-			
-	</iframe>
-
-</section>
-</div>
-<!-- Landing page -->
-
-<header> 
-	<div class="header">
-		<h1> <strong> STAYING SAFE WHILE LEARNING </strong> </h1>
-			<a href="https://www.twitter.com/" style="text-decoration: none;" target="_self"> Join us on Twitter</a> |
-			<a href="https://www.instagram.com/" style="text-decoration: none;" target="_self"> Join us on Instagram</a> |
-			<a href="" style="text-decoration: none;" target="_self"> Join the safest community on Discord</a> |
+	<div class="hero-text">
+		<h1 class="title">DigiSafe</h1>
+		<p class="cc">Keep your information personal</p>
+		<p class="cc">Stay safe and prepared against cybercrime and malicious actions</p>
+		<p class="cd">Your information is precious</p>
+	</div>
+	<div class="video-wrap">
+		<iframe src="https://www.youtube-nocookie.com/embed/YuzE-NCP9YE" title="Cybersecurity tips for students" loading="lazy"
+			allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 	</div>
 </header>
- 
 
-<!--  Cyber stats -- Using gridbox --> 
-<section class="grid-even-columns">  
-	<div class="item-stat1"> <img src="pics\top.png"
-		width="100" height="100" float="left"> The top 3 most attacked industries were Education/Research, Government/Military and Healthcare in 2022</div>
-	<div class="item-stat2"> <img src="pics\edu.png"
-		width="100" height="100"> Education Sector Experienced 44% Increase in Cyber-Attacks Over Last Year</div>
+<main id="main">
+<section class="header" aria-labelledby="community">
+	<h2 id="community">STAYING SAFE WHILE LEARNING</h2>
+	<p class="social-links">
+		<a href="https://www.twitter.com/" target="_blank" rel="noopener noreferrer">Join us on Twitter</a> |
+		<a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Join us on Instagram</a> |
+		<span class="soon">Discord community &ndash; coming soon</span>
+	</p>
+</section>
+
+<!-- Cyber stats -->
+<section class="grid-even-columns" aria-label="Cyber attack statistics">
+	<div class="item-stat">
+		<img src="pics/top.png" alt="" width="100" height="100">
+		<p>The top 3 most attacked industries were Education/Research, Government/Military and Healthcare in 2022.</p>
+	</div>
+	<div class="item-stat">
+		<img src="pics/edu.png" alt="" width="100" height="100">
+		<p>The education sector experienced a 44% increase in cyber-attacks over the previous year.</p>
 	</div>
 </section>
-<!-- Cyber stats -- Using Gridbox -->
 
-<!-- tips -- Using Grid -->
-<section div class="grid-container" > 
-	
-	<div class="item itempass">  
-		<img src="pics\lock.png" alt="strong lock" width="100px" height="100px">
-		<h1> Passwords </h1>
-			<h2> The passwords you use are one of the most important factors in staying safe online</h2>
-			<p>Having your dogs name as your password although cute is very risky, such passwords can be stolen or 
-				brute forced easily so Make sure your passwords are complex and include:</p>
-				<li> Uppercase Letters </li>
-				<li> Lowercase Letters </li>
-				<li> Numbers </li>
-				<li> Symbols </li>
-			<h3> <em> Tip: Use a password generator </em></h3>
-	</div>
- 
-<div class="item itemlink"> 
-	<img src="pics\link.png" alt="" width="100px" height="100px">
-	<h1> Links </h1>
-		<h2> Could lead to malware being installed on your machine</h2>
-		<p> Dont open a link if you are not sure what it is <br>
-			Same goes for files, dont download if you are not sure what you are downloading <br>
-			Make sure you trust the source <br> 
-		</p>
-</div>
+<!-- Tips -->
+<h2 class="section-title">Tips to protect yourself</h2>
+<section class="grid-container" aria-label="Security tips">
+	<article class="tip-card">
+		<img src="pics/lock.png" alt="" width="100" height="100">
+		<h2>Passwords</h2>
+		<h3>The passwords you use are one of the most important factors in staying safe online.</h3>
+		<p>Using your dog's name as a password is cute but risky &ndash; it can be guessed or brute-forced easily. Make your passwords long and complex, and include:</p>
+		<ul>
+			<li>Uppercase letters</li>
+			<li>Lowercase letters</li>
+			<li>Numbers</li>
+			<li>Symbols</li>
+		</ul>
+		<p class="tip">Tip: use a password manager to generate and store them.</p>
+	</article>
 
-	<div class="itemphis"> 
-		<img src="pics\hacker.png" alt="" width="100px" height="100px">
-		<h1> Phising </h1>
-			<h2>If its too good to be true, then its probably a scam!</h2>
-			<p>Dont fall for such, be sure to know to who you are talking and beware of their intentions<br>
-			Verify where you put your information and be extra cautious
-		 </p>
-	</div>
+	<article class="tip-card">
+		<img src="pics/link.png" alt="" width="100" height="100">
+		<h2>Links</h2>
+		<h3>A bad link can get malware installed on your machine.</h3>
+		<p>Don't open a link if you're not sure what it is.<br>
+			The same goes for files &ndash; don't download something you can't identify.<br>
+			Make sure you trust the source.</p>
+	</article>
+
+	<article class="tip-card">
+		<img src="pics/hacker.png" alt="" width="100" height="100">
+		<h2>Phishing</h2>
+		<h3>If it's too good to be true, it's probably a scam!</h3>
+		<p>Know who you are talking to and be wary of their intentions.<br>
+			Verify where you enter your information and be extra cautious.</p>
+	</article>
+
+	<article class="tip-card">
+		<img src="pics/lock.png" alt="" width="100" height="100">
+		<h2>Two-factor login</h2>
+		<h3>A stolen password alone shouldn't be enough.</h3>
+		<p>Turn on two-factor authentication (2FA) for your university, email and social accounts. An authenticator app is safer than SMS codes.</p>
+	</article>
+
+	<article class="tip-card">
+		<img src="pics/link.png" alt="" width="100" height="100">
+		<h2>HTTPS</h2>
+		<h3>Check the address bar before you type anything private.</h3>
+		<p>HTTPS (port 443) encrypts traffic between you and the site; plain HTTP (port 80) does not. The padlock only means the connection is encrypted &ndash; scammers get padlocks too, so still check the domain name.</p>
+	</article>
+
+	<article class="tip-card">
+		<img src="pics/hacker.png" alt="" width="100" height="100">
+		<h2>Updates &amp; public Wi-Fi</h2>
+		<h3>Patch early; trust cafe Wi-Fi less.</h3>
+		<p>Install OS and app updates promptly &ndash; most attacks use known, already-fixed bugs. On public Wi-Fi avoid logging in to sensitive accounts, or use a VPN.</p>
+	</article>
 </section>
-<!-- tips -- Using Grid -->
 
-<!-- Newsletter Sub Section -->
-<section class="sub" id="sub"> 
-	<h2> Subscribe to our newsletter </h2>
-		<form action="#"> 
-			<input 
-				type="email"
-				name="email"
-				id="email-sub"
-				class="email-sub"
-				required
-			/>
-	<input
-		type="submit"
-		value="Subscribe"
-		id="sumbit-btn"
-		class="sumbit-btn"
-</form> 
-<h2> Dont miss out on any new cybercrime! </h2>
+<!-- Tools -->
+<section class="tools" aria-labelledby="tools-h">
+	<h2 class="section-title" id="tools-h">Tools worth using</h2>
+	<ul class="tools-list">
+		<li><strong>Password manager</strong> <a href="https://bitwarden.com/" target="_blank" rel="noopener noreferrer">Bitwarden</a> or <a href="https://keepassxc.org/" target="_blank" rel="noopener noreferrer">KeePassXC</a> &ndash; unique password for every account.</li>
+		<li><strong>Breach check</strong> <a href="https://haveibeenpwned.com/" target="_blank" rel="noopener noreferrer">Have I Been Pwned</a> &ndash; see if your email appeared in a leak.</li>
+		<li><strong>Suspicious file or link?</strong> <a href="https://www.virustotal.com/" target="_blank" rel="noopener noreferrer">VirusTotal</a> &ndash; scan it before you open it.</li>
+		<li><strong>Ad &amp; tracker blocking</strong> <a href="https://ublockorigin.com/" target="_blank" rel="noopener noreferrer">uBlock Origin</a> &ndash; fewer malicious ads, fewer trackers.</li>
+	</ul>
 </section>
-<!-- Newsletter Sub Section -->
 
-<!-- Tools for privacy section -- using gridbox 
-<div class="grid-triple-container"> 
-	
-</div>
- Tools for privacy section -- using gridbox -->
+<!-- Learn everything first -->
+<section aria-labelledby="learn-h">
+	<h2 class="section-title" id="learn-h">Learn everything first</h2>
+	<dl class="glossary">
+		<dt>Phishing</dt>
+		<dd>A fake message (email, SMS, DM) that tricks you into handing over credentials or clicking something harmful.</dd>
+		<dt>Malware</dt>
+		<dd>Software built to damage or spy on a system &ndash; viruses, ransomware, keyloggers and so on.</dd>
+		<dt>Brute force</dt>
+		<dd>Trying huge numbers of password guesses automatically. Short or predictable passwords fall quickly.</dd>
+		<dt>2FA / MFA</dt>
+		<dd>A second proof of identity (app code, hardware key) on top of your password.</dd>
+		<dt>HTTPS</dt>
+		<dd>HTTP over an encrypted TLS connection, so others on the network can't read or alter what you send.</dd>
+	</dl>
+</section>
 
-<footer>  
-	<h3>  
-		&copy;2023. All rights reserved
-	</h3>
+<!-- Newsletter -->
+<section class="sub" id="sub" aria-labelledby="sub-h">
+	<h2 id="sub-h">Subscribe to our newsletter</h2>
+	<form id="newsletter-form" action="#" novalidate>
+		<label for="email-sub" class="sr-only">Email address</label>
+		<input type="email" name="email" id="email-sub" class="email-sub" placeholder="you@example.com" autocomplete="email" required>
+		<input type="submit" value="Subscribe" id="submit-btn" class="submit-btn">
+		<p class="form-status" id="newsletter-status" role="status" aria-live="polite"></p>
+	</form>
+	<p>Don't miss out on any new cybercrime!</p>
+</section>
+</main>
+<footer>
+	<h3>&copy; <span id="year">2023</span> DigiSafe. All rights reserved.</h3>
 </footer>
+<button type="button" class="scroll-up" id="scroll-up" aria-label="Scroll to top">&uarr;</button>
 </body>
 </html>
-
